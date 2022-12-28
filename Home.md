@@ -10,3 +10,5 @@ New Light is a Dredark Clan Management Discord Bot.
 * Ship Design Database / Manager
 
 New Light Development Server: https://discord.gg/WGmCS7pJ48 
+
+New Light Ping Page: https://New-Light-Discord-Bot.jawarrior.repl.co (Test Bot Page: https://new-light-test.jawarrior.repl.co/)

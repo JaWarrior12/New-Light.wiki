@@ -8,6 +8,7 @@ New Light has a semi-complex setup procedure. Please follow them exactly, if you
 3. Run `n!setupserver <ID Of Battle Links Channel>`, this command adds your server to New Light's databases and creates a role called `QuickPing` that restricts the QuickPing commands. Running the setup command requires the user to have `Administrator` permissions.
 4. The user who runs the setup command is the first on the authorization list for leadership restricted commands, using `n!authuser <UserID>` adds a user to this list, to use that command you must already be on the list.
 5. If you wish to use the Distribution module, use the command `n!defaultbal <items you want in balances, all separated by a semi-colon (;)>`. `n!addmember <@member>` adds users to the server's distribution list.
+6. *OPTIONAL*: If you wish to use the [Web Based Ping System](https://New-Light-Discord-Bot.jawarrior.repl.co) simply DM JaWarrior#1305 and ask about setup.
 
 If you wish to remove leadership authorization, the `Server Owner` must use the command `n!deauthuser <UserID>`.
 

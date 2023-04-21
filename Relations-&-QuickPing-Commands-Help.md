@@ -12,3 +12,4 @@ New Light Clan Relations & QuickPing Commands
 - qpadd <link> <name>; Adds a link with a set name to the server's QuickPing stores.
 - qpdel <ship_name>; Removes a link by name.
 - All QuickPing commands require an @QuickPing role that should be created on setup.
+- If a server wishes to use the QuickPing Webpage, they mus contact JaWarrior and ask about setup.

@@ -7,6 +7,14 @@ New Light features the capability to read and extract data from the Dredark Publ
 - econitemsnew <version> <year> <monthnumber> <day> <keys> (returns all items created by a source)  
 - itemschema <target_item> (gets item by ID, returns item data)
 - econdata <version> <year> <monthnumber> <day> <key> (Returns count data from the summary file)
-- readlogs <version>  <year> <monthnumber> <day> <key> (Key is how many entries you want, returns `key` log entries)
-- readships <version> <year> <monthnumber> <day> <key> (Key is how many entries you want, returns `key` ship entries)
-- searchhexcode [hex,shex,hexcode] <version> <year> <monthnumber> <day> <hex_code> <extra_key> <log_count> (returns `log_count` ship entries based on the provided `hex_code`, `extra_key` is defaulted to "hex_code" but can be src (source) or dst (destination))
+- readlogs <version>  <year> <monthnumber> <day> <key> (Key is how many entries you want, returns `key` log entries) - **Sample**:`n!readlogs prod 2023 4 21 12`
+- readships <version> <year> <monthnumber> <day> <key> (Key is how many entries you want, returns `key` ship entries) - **Sample**:`n!readships prod 2023 4 21 12`
+- searchhexcode [hex,shex,hexcode] <version> <year> <monthnumber> <day> <file> <hex_code> <extra_key (Optional)> <log_count (Optional)> (returns `log_count` ship entries based on the provided `hex_code`, `extra_key` is defaulted to "hex_code" but can be src (source) or dst (destination)) - **Sample**:`n!hex prod 2023 4 21 ships aa561 hex_code 50`
+
+#### Guide ####
+- Date Formatting: Year Month Day, April 1st 2023 -> 2023 4 1  
+- File= `ships` or `log`  
+- Key=Number of items  
+- Version=Test or Prod (Main) 
+- Searchhexcode is better than readships/readlogs as it searches for a specific ship and returns the data. extra_key and log_count are only if you pick the `log` file. 
+- itemschema searches by `ITEM_ID`

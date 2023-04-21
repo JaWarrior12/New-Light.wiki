@@ -4,10 +4,10 @@ New Light has a distribution feature, managing balances for members. All command
 
 
 ### Command List
-- logloot <@member> <item> <amount>; This command can add and subtract, so a negative amount subtracts.
-- reset <@member> <item>; Resets a member's balance.
-- balance <@member>; Calls a members balance
-- balall; Returns all balances in server
-- addmember <@member>; Adds a member
-- removemember <@member>; Removes a member
-- defaultbal <items (Seperated by `;`); Sets the server's default balance
+- logloot <@member> <item> <amount>; This command can add and subtract, so a negative amount subtracts. (Leadership Command)
+- reset <@member> <item>; Resets a member's balance. (Leadership Command)
+- balance <@member>; Calls a members balance.
+- balall; Returns all balances in server. (Leadership Command)
+- addmember <@member>; Adds a member. (Leadership Command)
+- removemember <@member>; Removes a member. (Leadership Command)
+- defaultbal <items (Seperated by `;`); Sets the server's default balance. (Leadership Command)

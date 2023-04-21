@@ -1,0 +1,15 @@
+# Developer's Notice #
+The Developer of New Light, JaWarrior, has full rights to manage every aspect of New Light.
+
+### Developer Rights ###
+- Server Data can be modified or deleted at any time. You are not required to receive a reason.
+- JaWarrior can ban servers and users from using New Light as he sees fit.
+- JaWarrior has full rights to remove New Light from a server for any reason.
+- JaWarrior has full right to add, remove, modify server authorization lists.
+- JaWarrior has full access to all of New Light's databases.
+
+##### Data Wipes/Modifications #####
+Server data can be wiped or modified at any time. A reason is not required but may commonly be: Changes to database format, key additions, dead server, Server Owner's Request, During Dev Support. If a database is to be wiped due to formatting changes, an attempt will be made to save data if possible. If you are a Server Owner please follow notifications on the development server.
+
+##### Banning Users/Servers #####
+Servers and Users may be banned from using New Light at any time for any reason. A reason is not required and nor is it required for the affected User/Server to be notified why. Common reasons may be: Misuse of New Light, Offensive Content, Attempts to Disrupt Operation, Hack Attempts.

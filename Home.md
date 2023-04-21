@@ -3,7 +3,7 @@
 New Light is a Dredark Clan Management Discord Bot.
 
 ###### Features
-* Distribution Manager
+* Distribution Manager - Automatic Logging + Verification
 * Relations Manager
 * QuickPing System that stores links and has a webpage for remote pings
 * Can call data from the Dredark Public Economy Data Dumps

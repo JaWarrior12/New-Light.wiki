@@ -13,5 +13,5 @@ New Light has a distribution feature, managing balances for members. All command
 - defaultbal <items (Seperated by `;`); Sets the server's default balance. (Leadership Command)
 
 ##### Default Balance
-The default balance items for New Light are as follows: Flux, Metal, Explosive, Ice, All Turrets, Pushers, Loaders, Rubber, RCDs, Balls, Scanners, & Handheld Pushers
+The default balance items for New Light are as follows: Flux, Loaders, Rcs, & Pushers
 The default balance can be changed with the `n!defaultbal` command.

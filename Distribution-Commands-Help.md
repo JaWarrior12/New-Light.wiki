@@ -11,3 +11,5 @@ New Light has a distribution feature, managing balances for members. All command
 - addmember <@member>; Adds a member. (Leadership Command)
 - removemember <@member>; Removes a member. (Leadership Command)
 - defaultbal <items (Seperated by `;`); Sets the server's default balance. (Leadership Command)
+
+##### Default Balance

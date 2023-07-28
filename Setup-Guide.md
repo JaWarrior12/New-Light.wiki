@@ -11,8 +11,8 @@ New Light has a semi-complex setup procedure. Please follow them exactly, if you
 6. Server Owner must authorize other users for leadership command access by using `n!authuser <User ID>
 7. If you wish to use the Distribution module, use the command `n!defaultbal <items you want in balances, all separated by a semi-colon (;)>`. `n!addmember <@member>` adds users to the server's distribution list.
 8. New Light WebPing is automatic setup, you simply configure the server's Battle Links channel with /serverconfig Ping Channel <Channel ID>
-If you wish to remove leadership authorization, the `Server Owner` must use the command `n!deauthuser <UserID>`.
+9. If you wish to remove leadership authorization, the `Server Owner` must use the command `n!deauthuser <UserID>`.
 
-If the server owner is unable to use `n!setupserver` and/or `n!authuser` you can contact JaWarrior#1305 about setup and authorization. 
+If the server owner is unable to use `n!setupserver` and/or `n!authuser` you can contact JaWarrior about setup and authorization. 
 
 The developer has full authority to remotely authorize and remove authorization from users, delete server data, order New Light to leave a server, and ban users from using New Light. Misuse of New Light will result in removal of access.

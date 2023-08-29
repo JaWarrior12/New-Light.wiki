@@ -1,5 +1,5 @@
 # New Light Economy Commands #
-New Light features the capability to read and extract data from the Dredark Public Economy Dumps. Using these commands however, can be challenging as they require specific formatting. Please see [Dredark Data Dump Documentation](https://pub.drednot/prod/coder-docs) for the key lists. Using Econ Commands semi-requires a basic understanding of JSON formatting.
+New Light features the capability to read and extract data from the Dredark Public Economy Dumps. Using these commands however, can be challenging as they require specific formatting. Please see [Dredark Data Dump Documentation](https://drednot.io/c/coder-docs/t/economy-data-dumps) for the key lists. Using Econ Commands semi-requires a basic understanding of JSON formatting.
 
 ### Command List ###  
   

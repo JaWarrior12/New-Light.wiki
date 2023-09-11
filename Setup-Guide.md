@@ -3,7 +3,7 @@
 New Light has a semi-complex setup procedure. Please follow them exactly, if you need help please DM JaWarrior#1305.
 
 ### Setup Commands
-1. Invite New Light to your server, it requires `Administrator` permissions.
+1. Invite New Light to your server, the permissions listed on the invite screen are the minimum required for New Light to function properly.
 2. When New Light joins a server, an invite link is sent to the development server (only the developer sees it) so the developer can join if needed.
 3. Run `n!setupserver <ID Of Battle Links Channel> <Distribution Logging Channel> <Clan Percent of Distro Loot> <Clan Storage Ship's Hexcode> <Member Role ID> <Store Member Balances?>`, this command adds your server to New Light's databases and creates a role called `QuickPing` that restricts the QuickPing commands. Running the setup command requires the user to have `Administrator` permissions.   
 4. `n!confighelp` provides help text on setup parameters.  

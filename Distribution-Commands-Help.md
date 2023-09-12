@@ -11,6 +11,7 @@ New Light has a distribution feature, managing balances for members. All command
 - addmember <@member>; Adds a member. (Leadership Command)
 - removemember <@member>; Removes a member. (Leadership Command)
 - defaultbal <items (Seperated by `;`); Sets the server's default balance. (Leadership Command)
+- deleteitem <@member> <item>; Deletes An Item From A Member's Balance. (Leadership Command)
 
 ##### Default Balance
 The default balance items for New Light are as follows: Flux, Loaders, Rcs, & Pushers

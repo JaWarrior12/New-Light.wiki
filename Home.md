@@ -14,3 +14,8 @@ New Light is a Dredark Clan Management Discord Bot.
 New Light Development Server: https://discord.gg/WGmCS7pJ48 
 
 New Light Ping Page: Currently Unavailable
+
+###### Markdown Guide
+- Command Arguments/Parameters are enclosed in __< >__
+- Command Aliases (Abbreviated Names) are enclosed in __[ ]__
+

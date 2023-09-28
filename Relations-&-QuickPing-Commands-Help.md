@@ -1,4 +1,4 @@
-# Relations Commands #
+# Relations & QuickPing Commands #
 New Light Clan Relations & QuickPing Commands
 
 ### Relations Command List ###

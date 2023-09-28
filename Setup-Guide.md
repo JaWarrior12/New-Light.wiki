@@ -1,6 +1,6 @@
 # Setup Guide
 
-New Light has a semi-complex setup procedure. Please follow them exactly, if you need help please DM JaWarrior#1305.
+New Light has a semi-complex setup procedure. Please follow them exactly, if you need help please DM JaWarrior.
 
 ### Setting Up New Light
 1. Invite New Light to your server, the permissions listed on the invite screen are the minimum required for New Light to function properly.

@@ -15,5 +15,5 @@ Server data can be wiped or modified at any time. A reason is not required but m
 Servers can be dropped from New Light for any reason at any time. If servers are not actively using New Light (Multiple, consecutive weeks) it may be decided to purge the server's data and remove New Light from the server. Notification of removal is not required. 
  
 ##### Banning Users/Servers #####
-Servers and Users may be banned from using New Light at any time for any reason. A reason is not required and nor is it required for the affected User/Server to be notified why. Common reasons may be: Misuse of New Light, Offensive Content, Attempts to Disrupt Operation, Hack Attempts.
+Servers and Users may be banned from using New Light at any time for any reason. A reason is not required and nor is it required for the affected User/Server to be notified why. Common reasons may be: Misuse of New Light, Offensive Content, Attempts to Disrupt Operation, Hack Attempts, Abusing Bugs
  

@@ -13,6 +13,10 @@ New Light has a distribution feature, managing balances for members. All command
 - `defaultbal <items (Seperated by *;*)>`; Sets the server's default balance. (Leadership Command)
 - `deleteitem <@member> <item>`; Deletes An Item From A Member's Balance. (Leadership Command)
 
+##### Non-User Balances
+Non-User Balances are balances that do not connect to a discord account. Non-User Balances cannot have any *SPACES* in the balance name! To work with NUBs you just type the balance name instead of <@user>.
+Example: *n!addmember testBalance* or *n!balance testBalance* or *n!logloot testBalance flux 500* or *n!removemember testBalance*
+
 ##### Default Balance
 The default balance items for New Light are as follows: Flux, Loaders, Rcs, & Pushers
 The default balance can be changed with the `n!defaultbal` command.

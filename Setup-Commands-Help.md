@@ -10,6 +10,7 @@ New Light Server Configuration Commands
 - `/serverconfig (SLASH COMMAND) <Option> <Input>`; Use confighelp for what the options mean, then input the values. ClanPercent can be a decimal.
 - `serverconfigalt <option> <input>`; Text command version of /serverconfig. Same options, use n!confighelp for an options list.
 - `memberlistconfig [mlc]`; Sets up the member list for the server, you must already specify a channel for memchan and role for memrole.
+- `serversettings`; Lists the configuration settings of the server
 
 ### Member List ###
 New Light has a member list feature, which can be activated by configuring a Member Role and Member List Channel. Once you have designated both those parameters with the `serverconfig` command simply run `n!memberlistconfig` or `n!mlc`. The member list is updated hourly for ever server.

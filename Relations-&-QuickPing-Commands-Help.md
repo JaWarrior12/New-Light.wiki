@@ -5,6 +5,7 @@ New Light Clan Relations & QuickPing Commands
 - `rel <clan>`; Searches for a clan by emoji, name, or abbreviation.
 - `changerel <relation> <clan>`; Changes a clan's relation, search by emoji, name, or abbreviaton. (Leadership Command)
 - `addrel <relation> <emoji> <abbreviation> <full_name>`; Adds a clan to the server's relations. (Leadership Command)
+- `delrel <clan>`; Deletes a relation by searching for the clan full name, abbreviation, or emoji. (Leadership Command)
 - `relall`; Calls all of the server's relations. (Leadership Command)
 
 ### QuickPing Command List ###

@@ -13,4 +13,4 @@ New Light Server Configuration Commands
 - `serversettings`; Lists the configuration settings of the server
 
 ### Member List ###
-New Light has a member list feature, which can be activated by configuring a Member Role and Member List Channel. Once you have designated both those parameters with the `serverconfig` command simply run `n!memberlistconfig` or `n!mlc`. The member list is updated hourly for ever server.
+New Light has a member list feature, which can be activated by configuring a Member Role and Member List Channel. Once you have designated both those parameters with the `serverconfig` command simply run `n!memberlistconfig` or `n!mlc`. The member list is updated hourly for ever server. Currently, the _Highest Role_ a member has is displayed.

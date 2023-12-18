@@ -8,7 +8,7 @@ New Light Server Configuration Commands
 - `authlist`; Lists all authorized users in a server, must be a server owner to use. 
 - `confighelp`; Configuration Help
 - `/serverconfig (SLASH COMMAND) <Option> <Input>`; Use confighelp for what the options mean, then input the values. ClanPercent can be a decimal.
-- `serverconfigalt <option> <input>`; Text command version of /serverconfig. Same options, use n!confighelp for an options list.
+- `serverconfigalt <option> <input>`; Text command version of /serverconfig. Same options, use n!confighelp or see [Here](https://github.com/JaWarrior12/New-Light/wiki/Setup-Guide#config-settings) for an options list.
 - `memberlistconfig [mlc]`; Sets up the member list for the server, you must already specify a channel for memchan and role for memrole.
 - `serversettings`; Lists the configuration settings of the server
 

@@ -19,11 +19,11 @@ The developer has full authority to remotely authorize and remove authorization 
 
 ### Config Settings
 The following are the available settings in New Light. The item in the parenthesis is the setting's argument when using `n!serverconfigat`
-* Ping Channel (pingchan) : Ship Link Ping Channel ID
-* Distribution Channel (distshan) : Distribution Logging Channel ID
-* Clan Percent (clanPercent) : The amount of each logged item amount that goes to the clan's balance. Decimals are allowed
-* Clan Storage (distship) : The _Hexcode_ of the clan's storage/distribution ship
-* Member Role (memrole) : The clan's member role's ID
-* Store Member Balances (storebal) : Does the clan store member balances or is all logged loot sent to the clan's balance? This is a Yes/No Value
-* Member List Channel (memchan) : The Channel ID of a server's member list channel.
-* Verify Distribution Logs (verdist) : Does the server use [Distribution Log Verification](https://github.com/JaWarrior12/New-Light/wiki/Distribution-Commands-Help#distribution-logging--log-verification) or just add logs to balances? This is a Yes/No Value
+* **Ping Channel** (*pingchan*) : Ship Link Ping Channel ID
+* **Distribution Channel** (*distshan*) : Distribution Logging Channel ID
+* **Clan Percent** (*clanPercent*) : The amount of each logged item amount that goes to the clan's balance. Decimals are allowed
+* **Clan Storage** (*distship*) : The _Hexcode_ of the clan's storage/distribution ship
+* **Member Role** (*memrole*) : The clan's member role's ID
+* **Store Member Balances** (*storebal*) : Does the clan store member balances or is all logged loot sent to the clan's balance? This is a Yes/No Value
+* **Member List Channel** (*memchan*) : The Channel ID of a server's member list channel.
+* **Verify Distribution Logs** (*verdist*) : Does the server use [Distribution Log Verification](https://github.com/JaWarrior12/New-Light/wiki/Distribution-Commands-Help#distribution-logging--log-verification) or just add logs to balances? This is a Yes/No Value

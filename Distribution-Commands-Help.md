@@ -27,8 +27,12 @@ The default balance can be changed with the `n!defaultbal` command.
 **This system is currently disabled due to reliability issues and issues verifying multiple logs properly.**
 
 New Light has two options for automatic distribution logging. The configuration option `verbal` controls which setting a server uses, *Yes* means verification while *No* means simple. The first, is the simple option. The simple option just adds the loot directly to the member's balance without verifying any item transfers. The second option, runs at 00:20 UTC every day and checks the economy logs for items transfers, verifying that the loot went to the clan storage.
+
+Non-Verification requires that a screenshot of the ship's Manifest Scanner scan is attached. This can be turned off with the `Require Non-Verification Proof` setting.
+
 #### Distribution Logging Reaction Guide
 ⏫ == Added Loot To Balances (Non-Verification Option)  
+⛔ == Screenshot Was Not Attached (Non-Verification Option, Proof Required)
 ⬆ == Added Log To Be Verified (Verification Option)  
 ❌ == Item Counts/Ship Hexcodes Do Not Match; No Transfer Found (Verification Option)  
 ✅ == Transfer Found, Balances Verified & Updated (Verification Option)  

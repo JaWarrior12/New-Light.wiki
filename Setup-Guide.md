@@ -26,4 +26,5 @@ The following are the available settings in New Light. The item in the parenthes
 * **Member Role** (*memrole*) : The clan's member role's ID
 * **Store Member Balances** (*storebal*) : Does the clan store member balances or is all logged loot sent to the clan's balance? This is a Yes/No Value
 * **Member List Channel** (*memchan*) : The Channel ID of a server's member list channel.
-* **Verify Distribution Logs** (*verdist*) : Does the server use [Distribution Log Verification](https://github.com/JaWarrior12/New-Light/wiki/Distribution-Commands-Help#distribution-logging--log-verification) or just add logs to balances? This is a Yes/No Value
+* **Verify Distribution Logs** (*verdist*) : Does the server use [Distribution Log Verification](https://github.com/JaWarrior12/New-Light/wiki/Distribution-Commands-Help#distribution-logging--log-verification) or just add logs to balances? This is a True/False Value
+* **Require Non-Verification Proof** (*nonverProof*) : Does the server require that a screenshot be attached to distribution logs if Verify Distribution Logs is set to False. This is a True/False value.

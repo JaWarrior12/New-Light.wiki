@@ -23,3 +23,6 @@ To update a ship's captains list, run `updateFakeTagSubmission <submissionId> ca
 
 #### Updating A Ship's Screenshot
 To update a ship's screenshot, run `updateFakeTagSubmission <submissionId> screenshot screenshot`. The first attachment on the message is taken as the new screenshot.
+
+### Fake Tag DB Submissions Managers
+FTDBSMs are community members who are highly thought of and knowledgeable about many other users in the community. FTDBSMs are responsible for monitoring and fixing incorrect submissions and/or incorrect submission info updates. FTDBSMs have no clan requirements, no clan is excluded but members may be blacklisted from holding the position over power abuse concerns. 

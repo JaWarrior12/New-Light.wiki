@@ -28,3 +28,5 @@ The following are the available settings in New Light. The item in the parenthes
 * **Member List Channel** (*memchan*) : The Channel ID of a server's member list channel.
 * **Verify Distribution Logs** (*verdist*) : Does the server use [Distribution Log Verification](https://github.com/JaWarrior12/New-Light/wiki/Distribution-Commands-Help#distribution-logging--log-verification) or just add logs to balances? This is a True/False Value
 * **Require Non-Verification Proof** (*nonverProof*) : Does the server require that a screenshot be attached to distribution logs if Verify Distribution Logs is set to False. This is a True/False value.
+* **Track Log Channel**. (*trackLogChannel*) : Which channel the daily item transfer report will be sent to. Input Channel Id or Chanel jump (#channel-name) 
+* **Track Log Filters Out Non Ship Entries?** (*logFiltersNonShips*) : Whether or not item transfers (pickups) from bot/mining loot will be included in the daily item transfer report. This is a True/False value.

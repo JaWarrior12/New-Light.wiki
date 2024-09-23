@@ -7,4 +7,4 @@ New Light offers daily item transfers reports for a provided list of ships. Both
 - **Logs Filter Non-Ship Entities** (_logFiltersNonShips_): Are items collected from bots/tiles included in the daily report.
 
 ## Commands
-- `updateTrackList [utl] <function> <hex_code>`; Adds/Removes a ship to/from the server's track list by hex_code (DO NOT USE {} FOR HEXCODE). Also displays the current track list for the server. Valid options for the _function_ parameter: add, remove, list.
+- `updateTrackList [utl] <function> <hex_code>`; Adds/Removes a ship to/from the server's track list by hex_code (DO NOT INCLUDE THE {} IN HEXCODE). Also displays the current track list for the server. Valid options for the _function_ parameter: add, remove, list.

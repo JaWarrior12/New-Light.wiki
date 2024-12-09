@@ -10,6 +10,7 @@ New Light is a Dredark Clan Management Discord Bot.
 * Ship Design Database / Manager
 * Member List
 * Item Exchange Rates (Trade Prices)
+* Daily Reports
 
 New Light Development Server: https://discord.gg/WGmCS7pJ48 
 

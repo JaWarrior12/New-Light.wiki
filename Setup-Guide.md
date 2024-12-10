@@ -30,3 +30,4 @@ The following are the available settings in New Light. The item in the parenthes
 * **Require Non-Verification Proof** (*nonverProof*) : Does the server require that a screenshot be attached to distribution logs if Verify Distribution Logs is set to False. This is a True/False value.
 * **Track Log Channel**. (*trackLogChannel*) : Which channel the daily item transfer report will be sent to. Input Channel Id or Chanel jump (#channel-name) 
 * **Track Log Filters Out Non Ship Entries?** (*logFiltersNonShips*) : Whether or not item transfers (pickups) from bot/mining loot will be included in the daily item transfer report. This is a True/False value.
+* **Inventory Log Channel**. (*inventoryLogChannel*) : Which channel the daily inventory report will be sent to. Input Channel Id or Chanel jump (#channel-name) 

@@ -14,3 +14,7 @@ New Light Server Configuration Commands
 
 ### Member List ###
 New Light has a member list feature, which can be activated by configuring a Member Role and Member List Channel. Once you have designated both those parameters with the `serverconfig` command simply run `n!memberlistconfig` or `n!mlc`. The member list is updated hourly for ever server. Currently, the _Highest Role_ a member has is displayed.
+#### Steps:
+1. Get the ID of your member role (Your @clan role). Use `/serverconfig` and select the __Member Role__ option. In the value box, input the role ID.
+2. Get the ID of your member list channel (Where you want the list posted). Use `/serverconfig` and select the __Member List CHannel__ option. In the value box, input the channel ID.
+3. Run the `n!memberlistconfig` command.

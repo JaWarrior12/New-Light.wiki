@@ -10,6 +10,7 @@ New Light features the capability to read and extract data from the Dredark Publ
 - `readlogs <version>  <year> <monthnumber> <day> <key>`; Key is how many entries you want, returns `key` log entries - **Sample**:`n!readlogs prod 2023 4 21 12`
 - `readships <version> <year> <monthnumber> <day> <key>`; Key is how many entries you want, returns `key` ship entries - **Sample**:`n!readships prod 2023 4 21 12`
 - `searchhexcode [hex,shex,hexcode] <version> <year> <monthnumber> <day> <file> <hex_code> <extra_key (Optional)> <log_count (Optional)>`; Returns `log_count` ship entries based on the provided `hex_code`, `extra_key` is defaulted to "hex_code" but can be src (source) or dst (destination) - **Sample**:`n!hex prod 2023 4 21 ships aa561 hex_code 50`
+- `detailedTransferSearch [dts,dsearch,detailed] <version> <startYear> <startMonth> <startDay> <endYear> <endMonth> <endDay> <hex_code>`; Searches a range of dates for all transfers to/from a given ship. Max Date Range: 365 Days (Or 5 Minutes of Runtime). **Sample**:`n!dts prod 2024 11 20 2024 12 20 abc123`
 
 #### Guide ####
 - Date Formatting: Year Month Day, April 1st 2023 -> 2023 4 1  

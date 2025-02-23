@@ -2,7 +2,7 @@
 
 New Light has a semi-complex setup procedure. Please follow them exactly, if you need help please DM JaWarrior.
 
-### Setting Up New Light
+## Setting Up New Light
 1. Invite New Light to your server, the permissions listed on the invite screen are the minimum required for New Light to function properly.
 2. When New Light joins a server, an invite link is sent to the development server (only the developer sees it) so the developer can join if needed.
 3. Run `n!setupserver`, this command adds your server to New Light's databases and creates a role called `QuickPing` that restricts the QuickPing commands. Running the setup command requires the user to be the server owner.   
@@ -16,6 +16,24 @@ New Light has a semi-complex setup procedure. Please follow them exactly, if you
 If the server owner is unable to use `n!setupserver` and/or `n!authuser` you can contact JaWarrior about setup and authorization. 
 
 The developer has full authority to remotely authorize and remove authorization from users, delete server data, order New Light to leave a server, and ban users from using New Light. Misuse of New Light will result in removal of access.
+
+### Required Permissions
+The following permissions are required for the bot the function at the base level:
+- Embed Links (Help Command REQUIRES This!!!!!!)
+- Application Commands
+- Read Messages
+- Create Public Threads
+- Add Reactions 
+- View Channels (Must be enabled for any channel you want New Light to function in)
+- Send Messages In Threads
+
+The following permissions are required for MOST advanced features; such as distribution, ship tracking, and economy dump systems:
+- Read Message History (Distro)
+- Manage Threads (Distro)
+- Manage Messages (Member List)
+- Create Polls (Nothing Yet, Just Future-Proofing)
+- Create Instant Invite (If you would like the developers to be able to join your server easily)
+- Create Private Threads (Nothing Yet, Just Future-Proofing)
 
 ### Config Settings
 The following are the available settings in New Light. The item in the parenthesis is the setting's argument when using `n!serverconfigat`

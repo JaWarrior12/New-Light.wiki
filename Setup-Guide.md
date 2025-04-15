@@ -17,7 +17,7 @@ If the server owner is unable to use `n!setupserver` and/or `n!authuser` you can
 
 The developer has full authority to remotely authorize and remove authorization from users, delete server data, order New Light to leave a server, and ban users from using New Light. Misuse of New Light will result in removal of access.
 
-### Required Permissions
+### Bot Permissions
 The following permissions are required for the bot the function at the base level:
 - Send Messages
 - Embed Links (Help Command REQUIRES This!!!!!!)

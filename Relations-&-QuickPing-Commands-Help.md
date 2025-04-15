@@ -1,5 +1,6 @@
 # Relations & QuickPing Commands #
 New Light Clan Relations & QuickPing Commands
+**NOTICE:** `QuickPing Is Disabled`
 
 ### Relations Command List ###
 - `rel <clan>`; Searches for a clan by emoji, name, or abbreviation.

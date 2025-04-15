@@ -16,6 +16,11 @@ New Light Development Server: https://discord.gg/WGmCS7pJ48
 
 New Light Ping Page: Currently Unavailable
 
+#### How To Use: Help Command
+The Help Command has some useful features!
+- Multiple Search Options: `n!help`(Menu), `n!help Server Commands`(Specific Module), and `n!help searchhexcode`(Specific Command) are all valid!
+- You can get the general menu, go directly to a module, or even retrieve a specific command!
+
 #### Markdown Guide
 - Command Arguments/Parameters are enclosed in __< >__
 - Command Aliases (Abbreviated Names) are enclosed in __[ ]__

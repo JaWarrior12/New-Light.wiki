@@ -19,6 +19,7 @@ The developer has full authority to remotely authorize and remove authorization 
 
 ### Required Permissions
 The following permissions are required for the bot the function at the base level:
+- Send Messages
 - Embed Links (Help Command REQUIRES This!!!!!!)
 - Application Commands
 - Read Messages
